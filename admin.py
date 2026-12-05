@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-admin.py – zentrales Verwaltungsprogramm für den Notizen-Server.
+admin.py - zentrales Verwaltungsprogramm für den Notizen-Server.
 
 Beispiele:
     python admin.py init                       Datenverzeichnis, Schlüssel und Datenbank anlegen
